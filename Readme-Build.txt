@@ -31,7 +31,7 @@ Currently using version 3.14.6.
 - "pip install pywin32" (currently "build 312")
 
 wxWidgets: http://www.wxwidgets.org/
-Currently using version 3.3.4. Min supported is 3.1.6.
+Currently using version 3.4.0. Min supported is 3.1.6.
 Make sure WXWIN is set to wxWidgets root directory.
 -- Note, when changing version used during release, update fr.po (see Readme
    in AgilityBookLibs/lang/res/fr_FR) IMPORTANT: This means the directory name
@@ -49,7 +49,7 @@ Make sure WXWIN is set to wxWidgets root directory.
   - Set wxUSE_UNSAFE_WXSTRING_CONV to 0 (currently 1)
   - Set wxUSER_PRIVATE_FONTS to 0 (currently 1)
 
-=== Changes to 3.3.3, 3.3.4
+=== Changes to 3.3.3, 3.3.4, 3.4.0
   (include/wx/msw/setup.h)
   - Set wxWIN_COMPATIBILITY_3_2 to 0 (currently 1)
   - Specifically set wxDEBUG_LEVEL (uncomment ifdef/define items) (Otherwise
@@ -313,12 +313,6 @@ Note, to build using the xcode project, you need to enable xcode to use env vars
 To determine clang precessor defines (works for gcc also):
   clang -dM -E -x c /dev/null
 
-OSX 10.9:
-- Create/add to /etc/launchd.conf (replace /Users/dconnet with your HOME)
-  Must reboot after modifying.
-===
-setenv WXBASE /Users/dconnet/devtools/wx
-setenv WXWIN /Users/dconnet/devtools/wx/wxWidgets-3.3.4
 ====
 OSX 10.10+:
 - launchd.conf has been deprecated.
@@ -339,7 +333,7 @@ OSX 10.10+:
     <string>-c</string>
     <string>
     launchctl setenv WXBASE /Users/dconnet/devtools/wx
-    launchctl setenv WXWIN /Users/dconnet/devtools/wx/wxWidgets-3.3.4
+    launchctl setenv WXWIN /Users/dconnet/devtools/wx/wxWidgets-3.4.0
     </string>
   </array>
   <key>RunAtLoad</key>
